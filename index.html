@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#38240D">
+  <meta name="description" content="Baisa Harika — aspiring Java Full Stack Developer. Projects in Java, web development and computer vision.">
+  <title>Baisa Harika — Digital Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-meter" aria-hidden="true"><span id="scrollMeterFill"></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="wordmark magnetic" href="#top" aria-label="Baisa Harika home">
+      <span class="wordmark-symbol">BH</span><span>BAISA HARIKA<span class="wordmark-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Capabilities</a><a href="#work">Selected work</a><a href="#journey">Journey</a><a href="#contact" class="nav-contact magnetic">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <div class="hero-topline reveal">
+        <span class="eyebrow"><i class="live-dot"></i> Available for entry-level opportunities</span>
+        <span class="hero-index">PORTFOLIO / 2026</span>
+      </div>
+      <div class="hero-main">
+        <p class="hero-kicker reveal">Aspiring Java Full Stack Developer</p>
+        <h1 class="hero-title" aria-label="Baisa Harika">
+          <span class="title-line"><span class="title-word" data-text="BAISA">BAISA</span></span>
+          <span class="title-line title-line-offset"><span class="title-word title-outline" data-text="HARIKA">HARIKA</span><span class="title-star">✳</span></span>
+        </h1>
+        <div class="hero-bottom reveal">
+          <p class="hero-statement">Ideas into applications.<br><em>Learning into engineering.</em></p>
+          <div class="hero-intro">
+            <p>IT graduate exploring the craft of building useful digital experiences — from Java applications to computer-vision projects.</p>
+            <a class="round-link magnetic" href="#work" aria-label="Explore selected work"><span>EXPLORE<br>MY WORK</span><b>↘</b></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-foot">
+        <span>HYDERABAD, INDIA</span>
+        <span>SCROLL TO EXPLORE <b class="scroll-arrow">↓</b></span>
+        <span>01 — 06</span>
+      </div>
+      <svg class="hero-doodle" viewBox="0 0 240 140" aria-hidden="true">
+        <path class="draw-path" d="M8 112 C45 8 94 8 117 76 S178 147 231 22"/>
+        <path class="draw-path path-delay" d="M12 124 C65 56 102 56 137 96 S196 112 230 58"/>
+      </svg>
+    </section>
+
+    <section class="intro-section section-pad" id="about">
+      <div class="section-meta reveal"><span>01 / THE PERSON</span><span>ABOUT</span></div>
+      <div class="intro-grid">
+        <h2 class="editorial-heading reveal">Curiosity,<br><span class="serif-italic">with a</span><br>technical edge<span class="orange-dot">.</span></h2>
+        <div class="intro-copy reveal">
+          <p class="large-copy">I’m Baisa Harika, an Information Technology graduate who enjoys turning ideas into practical digital solutions.</p>
+          <p>My foundation includes Java, Python, web technologies and database concepts. Through academic projects, internships and developer training, I’m building the confidence to design, develop and improve real applications.</p>
+          <div class="stat-row">
+            <div class="stat"><strong data-count="7.94">7.94</strong><span>CGPA / B.Tech</span></div>
+            <div class="stat"><strong>2025</strong><span>Graduate</span></div>
+            <div class="stat"><strong>3</strong><span>Featured projects</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="about-stamp" aria-hidden="true"><span>LEARN</span><b>✳</b><span>BUILD</span></div>
+    </section>
+
+    <section class="skills-section section-pad" id="skills">
+      <div class="section-meta light-meta reveal"><span>02 / THE TOOLKIT</span><span>CAPABILITIES</span></div>
+      <div class="skills-heading">
+        <h2 class="editorial-heading light-heading reveal">A growing<br><span class="serif-italic">creative</span> toolkit<span class="orange-dot">.</span></h2>
+        <p class="skills-aside reveal">A practical foundation, with deeper skills developing through guided training and hands-on projects.</p>
+      </div>
+      <div class="skill-orbit-wrap">
+        <div class="skill-orbit" aria-hidden="true"><span>JAVA</span><span>PYTHON</span><span>SQL</span><span>WEB</span><span>AI / CV</span></div>
+        <div class="skill-core"><span>BH</span><small>TECH<br>STACK</small></div>
+      </div>
+      <div class="skill-columns">
+        <article class="skill-column reveal" style="--i:0"><span class="skill-no">01</span><h3>Programming</h3><div class="skill-pills"><span>Java</span><span>Python</span><span>C</span></div><p>Core programming concepts and problem-solving foundations.</p></article>
+        <article class="skill-column reveal" style="--i:1"><span class="skill-no">02</span><h3>Web & database</h3><div class="skill-pills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL</span><span>MySQL</span></div><p>Frontend fundamentals, relational data and application concepts.</p></article>
+        <article class="skill-column reveal" style="--i:2"><span class="skill-no">03</span><h3>Project exposure</h3><div class="skill-pills"><span>TensorFlow</span><span>OpenCV</span><span>Spring Boot</span><span>Hibernate</span><span>React</span></div><p>Computer-vision project experience and ongoing full-stack training.</p></article>
+      </div>
+    </section>
+
+    <section class="work-section section-pad" id="work">
+      <div class="section-meta reveal"><span>03 / SELECTED WORK</span><span>PROJECT INDEX</span></div>
+      <div class="work-head">
+        <h2 class="editorial-heading reveal">Made with<br><span class="serif-italic">intent.</span></h2>
+      </div>
+      <div class="carousel-viewport" id="carouselViewport">
+        <div class="project-track" id="projectTrack">
+          <article class="project-card project-card-active" data-project="0">
+            <div class="project-image image-action">
+              <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1400&q=85" alt="Athlete running outdoors, representing human action recognition" loading="lazy">
+              <div class="image-overlay"></div><span class="image-index">PROJECT / 01</span><span class="image-tag">COMPUTER VISION</span>
+              <div class="image-crosshair">+</div>
+            </div>
+            <div class="project-detail"><div><span class="project-type">AI / MACHINE LEARNING</span><h3>Human Action<br><em>Recognition</em></h3><p>Recognising human activities from video using a CNN + RNN/LSTM approach, with TensorFlow, Keras and OpenCV.</p><div class="project-tags"><span>TensorFlow</span><span>OpenCV</span><span>CNN + LSTM</span></div></div><div class="project-foot"><span>Reported accuracy · 85%</span><a href="https://github.com/baisa-8" target="_blank" rel="noreferrer">GITHUB PROFILE ↗</a></div></div>
+          </article>
+          <article class="project-card" data-project="1">
+            <div class="project-image image-mandi">
+              <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1400&q=85" alt="Colourful fresh vegetables at a market, representing E-Mandi" loading="lazy">
+              <div class="image-overlay"></div><span class="image-index">PROJECT / 02</span><span class="image-tag">WEB EXPERIENCE</span>
+              <div class="image-crosshair">+</div>
+            </div>
+            <div class="project-detail"><div><span class="project-type">FRONTEND / MARKETPLACE</span><h3>E-Mandi<br><em>Vegetable Market</em></h3><p>An online vegetable-market concept built with HTML, CSS and JavaScript to make browsing produce clearer and more approachable.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><div class="project-foot"><span>Reported UX improvement · 30%</span><a href="https://github.com/baisa-8" target="_blank" rel="noreferrer">GITHUB PROFILE ↗</a></div></div>
+          </article>
+          <article class="project-card" data-project="2">
+            <div class="project-image image-laundry">
+              <div class="order-flow" role="img" aria-label="Order progress from received to ready for pickup"><span>Received</span><span>In progress</span><span>Ready for pickup</span></div>
+              <div class="image-overlay"></div><span class="image-index">PROJECT / 03</span><span class="image-tag">JAVA WEB APPLICATION</span>
+              <div class="image-crosshair">+</div>
+            </div>
+            <div class="project-detail"><div><span class="project-type">FULL-STACK PROJECT</span><h3>Laundry Order<br><em>Tracker</em></h3><p>A laundry order-management concept with customer orders, billing data and a clear progression from received to ready for pickup.</p><div class="project-tags"><span>Core Java</span><span>Servlets</span><span>JDBC</span><span>MySQL</span></div></div><div class="project-foot"><span>Completed project</span><a href="https://github.com/baisa-8" target="_blank" rel="noreferrer">GITHUB PROFILE ↗</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="journey-section section-pad" id="journey">
+      <div class="section-meta light-meta reveal"><span>04 / THE PATH</span><span>JOURNEY</span></div>
+      <h2 class="editorial-heading light-heading reveal">In progress.<br><span class="serif-italic">By design.</span></h2>
+      <div class="timeline">
+        <article class="timeline-item reveal" style="--i:0"><span class="timeline-pin"></span><div><span class="timeline-date">2025</span><h3>B.Tech · Information Technology</h3><p>Institute of Aeronautical Engineering · CGPA 7.94</p></div><span class="timeline-index">01</span></article>
+        <article class="timeline-item reveal" style="--i:1"><span class="timeline-pin"></span><div><span class="timeline-date">Internship</span><h3>Android Development</h3><p>Eduskills & AICTE · Built a basic task-management Android application.</p></div><span class="timeline-index">02</span></article>
+        <article class="timeline-item reveal" style="--i:2"><span class="timeline-pin"></span><div><span class="timeline-date">6 weeks</span><h3>AWS Internship · NSIC</h3><p>Exposure to AWS services including EC2, S3 and Lambda.</p></div><span class="timeline-index">03</span></article>
+        <article class="timeline-item reveal" style="--i:3"><span class="timeline-pin"></span><div><span class="timeline-date">Sep 2026 — Present</span><h3>Java Full Stack Training</h3><p>Codegnan IT Solutions · Core Java, web technologies, database integration and project simulations.</p></div><span class="timeline-index">04</span></article>
+      </div>
+    </section>
+
+    <section class="credentials-section section-pad">
+      <div class="section-meta reveal"><span>05 / THE ARCHIVE</span><span>CREDENTIALS</span></div>
+      <h2 class="editorial-heading reveal">Small wins.<br><span class="serif-italic">Real momentum.</span></h2>
+      <div class="credential-strip">
+        <article class="credential-card reveal" style="--i:0"><span>01 / PYTHON</span><b>Infosys Springboard</b><small>Basics of Python</small></article>
+        <article class="credential-card reveal" style="--i:1"><span>02 / PYTHON</span><b>HackerRank</b><small>5-star Gold Badge</small></article>
+        <article class="credential-card reveal" style="--i:2"><span>03 / SQL</span><b>HackerRank</b><small>5-star Gold Badge</small></article>
+        <article class="credential-card reveal" style="--i:3"><span>04 / PYTHON</span><b>Kaggle</b><small>Python Programming</small></article>
+        <article class="credential-card reveal" style="--i:4"><span>05 / PROBLEM SOLVING</span><b>CodeChef</b><small>Bronze Badge</small></article>
+        <article class="credential-card reveal" style="--i:5"><span>06 / RECOGNITION</span><b>National Coding Competition</b><small>Top 10% recognition</small></article>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="contact-blob" aria-hidden="true"></div>
+      <div class="section-meta light-meta reveal"><span>06 / THE NEXT CHAPTER</span><span>CONTACT</span></div>
+      <h2 class="contact-title reveal">Let's make<br><em>something</em><br>meaningful<span>.</span></h2>
+      <div class="contact-bottom">
+        <p>Open to entry-level opportunities, internships and conversations about building useful technology.</p>
+        <div class="contact-links">
+          <a class="contact-link magnetic" href="mailto:baisa9939@gmail.com"><span>EMAIL</span><b>baisa9939@gmail.com</b><i>↗</i></a>
+          <a class="contact-link magnetic" href="https://linkedin.com/in/baisa-harika" target="_blank" rel="noreferrer"><span>LINKEDIN</span><b>Connect professionally</b><i>↗</i></a>
+          <a class="contact-link magnetic" href="https://github.com/baisa-8" target="_blank" rel="noreferrer"><span>GITHUB</span><b>Explore repositories</b><i>↗</i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a href="#top" class="footer-mark">BH<span>.</span></a><span>DESIGNED WITH CURIOSITY · BUILT WITH INTENT</span><span>© <span id="year"></span> BAISA HARIKA</span></footer>
+  <div class="transition-curtain" id="transitionCurtain" aria-hidden="true"></div>
+</body>
+</html>
