@@ -4,13 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#38240D">
+  <meta name="color-scheme" content="light">
   <meta name="description" content="Baisa Harika — aspiring Java Full Stack Developer. Projects in Java, web development and computer vision.">
-  <title>Baisa Harika — Digital Atelier</title>
+  <title>Baisa Harika | Digital Atelier</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 </head>
 <body>
   <div class="scroll-meter" aria-hidden="true"><span id="scrollMeterFill"></span></div>
@@ -18,14 +23,14 @@
   <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
 
   <header class="site-header">
-    <a class="wordmark magnetic" href="#top" aria-label="Baisa Harika home">
+    <a class="wordmark magnetic" href="#home" aria-label="Baisa Harika home">
       <span class="wordmark-symbol">BH</span><span>BAISA HARIKA<span class="wordmark-dot">.</span></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation">
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
       <span></span><span></span>
     </button>
     <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#skills">Capabilities</a><a href="#work">Selected work</a><a href="#journey">Journey</a><a href="#contact" class="nav-contact magnetic">Let's talk <span>↗</span></a>
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#journey">Journey</a><a href="#contact" class="nav-contact magnetic">Let's talk <span>↗</span></a>
     </nav>
   </header>
 
@@ -41,6 +46,7 @@
       <div class="hero-main">
         <p class="hero-kicker reveal">Aspiring Java Full Stack Developer</p>
         <h1 class="hero-title" aria-label="Baisa Harika">
+          <div class="hero-photo"><img src="assets/harika-profile.webp" alt="Baisa Harika, aspiring Java Full Stack Developer" fetchpriority="high"></div>
           <span class="title-line"><span class="title-word" data-text="BAISA">BAISA</span></span>
           <span class="title-line title-line-offset"><span class="title-word title-outline" data-text="HARIKA">HARIKA</span><span class="title-star">✳</span></span>
         </h1>
@@ -66,7 +72,7 @@
     <section class="intro-section section-pad" id="about">
       <div class="section-meta reveal"><span>01 / THE PERSON</span><span>ABOUT</span></div>
       <div class="intro-grid">
-        <h2 class="editorial-heading reveal">Curiosity,<br><span class="serif-italic">with a</span><br>technical edge<span class="orange-dot">.</span></h2>
+        <h2 class="editorial-heading reveal">Curiosity, <span class="serif-italic">with a</span><br>technical edge<span class="orange-dot">.</span></h2>
         <div class="intro-copy reveal">
           <p class="large-copy">I’m Baisa Harika, an Information Technology graduate who enjoys turning ideas into practical digital solutions.</p>
           <p>My foundation includes Java, Python, web technologies and database concepts. Through academic projects, internships and developer training, I’m building the confidence to design, develop and improve real applications.</p>
@@ -98,9 +104,9 @@
     </section>
 
     <section class="work-section section-pad" id="work">
-      <div class="section-meta reveal"><span>03 / SELECTED WORK</span><span>PROJECT INDEX</span></div>
-      <div class="work-head">
-        <h2 class="editorial-heading reveal">Made with<br><span class="serif-italic">intent.</span></h2>
+      <div class="section-meta reveal"><span>03 / PROJECTS</span><span>PROJECT INDEX</span></div>
+      <div class="work-head"> 
+        <h2 class="editorial-heading reveal">Made with <span class="serif-italic">intent.</span></h2>
       </div>
       <div class="carousel-viewport" id="carouselViewport">
         <div class="project-track" id="projectTrack">
@@ -134,7 +140,7 @@
 
     <section class="journey-section section-pad" id="journey">
       <div class="section-meta light-meta reveal"><span>04 / THE PATH</span><span>JOURNEY</span></div>
-      <h2 class="editorial-heading light-heading reveal">In progress.<br><span class="serif-italic">By design.</span></h2>
+      <h2 class="editorial-heading light-heading reveal">In progress. <span class="serif-italic">By design.</span></h2>
       <div class="timeline">
         <article class="timeline-item reveal" style="--i:0"><span class="timeline-pin"></span><div><span class="timeline-date">2025</span><h3>B.Tech · Information Technology</h3><p>Institute of Aeronautical Engineering · CGPA 7.94</p></div><span class="timeline-index">01</span></article>
         <article class="timeline-item reveal" style="--i:1"><span class="timeline-pin"></span><div><span class="timeline-date">Internship</span><h3>Android Development</h3><p>Eduskills & AICTE · Built a basic task-management Android application.</p></div><span class="timeline-index">02</span></article>
@@ -159,19 +165,41 @@
     <section class="contact-section section-pad" id="contact">
       <div class="contact-blob" aria-hidden="true"></div>
       <div class="section-meta light-meta reveal"><span>06 / THE NEXT CHAPTER</span><span>CONTACT</span></div>
-      <h2 class="contact-title reveal">Let's make<br><em>something</em><br>meaningful<span>.</span></h2>
+      <center><h2 class="contact-title reveal">Let's make<br><em>something</em><br>meaningful<span>.</span></h2></center>
       <div class="contact-bottom">
         <p>Open to entry-level opportunities, internships and conversations about building useful technology.</p>
-        <div class="contact-links">
-          <a class="contact-link magnetic" href="mailto:baisa9939@gmail.com"><span>EMAIL</span><b>baisa9939@gmail.com</b><i>↗</i></a>
-          <a class="contact-link magnetic" href="https://linkedin.com/in/baisa-harika" target="_blank" rel="noreferrer"><span>LINKEDIN</span><b>Connect professionally</b><i>↗</i></a>
-          <a class="contact-link magnetic" href="https://github.com/baisa-8" target="_blank" rel="noreferrer"><span>GITHUB</span><b>Explore repositories</b><i>↗</i></a>
-        </div>
+        
+<div class="contact-links">
+  <a class="contact-link magnetic" href="mailto:baisa9939@gmail.com">
+    <span class="contact-icon">
+      <i class="fa-solid fa-envelope"></i>
+    </span>
+    <b>baisa9939@gmail.com</b>
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+  </a>
+
+  <a class="contact-link magnetic" href="https://linkedin.com/in/baisa-harika" target="_blank" rel="noreferrer">
+    <span class="contact-icon">
+      <i class="fa-brands fa-linkedin"></i>
+    </span>
+    <b>Connect professionally</b>
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+  </a>
+
+  <a class="contact-link magnetic" href="https://github.com/baisa-8" target="_blank" rel="noreferrer">
+    <span class="contact-icon">
+      <i class="fa-brands fa-github"></i>
+    </span>
+    <b>Explore repositories</b>
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+  </a>
+</div>
+
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><a href="#top" class="footer-mark">BH<span>.</span></a><span>DESIGNED WITH CURIOSITY · BUILT WITH INTENT</span><span>© <span id="year"></span> BAISA HARIKA</span></footer>
+  <footer class="site-footer"><a href="#home" class="footer-mark">BH<span>.</span></a><span>DESIGNED WITH CURIOSITY · BUILT WITH INTENT</span><span>© <span id="year"></span> BAISA HARIKA</span></footer>
   <div class="transition-curtain" id="transitionCurtain" aria-hidden="true"></div>
 </body>
 </html>
