@@ -1,0 +1,6 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#38240D"></rect>
+  <text x="8" y="43" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#FDFBD4">BH</text>
+  <path d="M51 10 L53 16 L59 18 L53 20 L51 26 L49 20 L43 18 L49 16 Z" fill="#C05800"></path>
+</svg>
